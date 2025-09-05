@@ -8,6 +8,11 @@ const setup = () => {
       select: () => ({
         from: () => [],
       }),
+      insert: (table: any) => ({
+        values: (data: any) => ({
+          returning: () => Promise.resolve([])
+        })
+      })
     };
   }
 
